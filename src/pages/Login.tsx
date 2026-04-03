@@ -456,10 +456,10 @@ export const Login: React.FC = () => {
 
                   {/* Demo Credentials Section */}
                   <Box sx={{ mt: 3, textAlign: 'center' }}>
-                    <Typography variant="caption" color="text.secondary" sx={{ mb: 1.5, display: 'block' }}>
+                    {/* <Typography variant="caption" color="text.secondary" sx={{ mb: 1.5, display: 'block' }}>
                       🎯 Quick Login with Demo Accounts:
-                    </Typography>
-                    <Stack direction="row" spacing={1} justifyContent="center" flexWrap="wrap" useFlexGap sx={{ gap: 1 }}>
+                    </Typography> */}
+                    {/* <Stack direction="row" spacing={1} justifyContent="center" flexWrap="wrap" useFlexGap sx={{ gap: 1 }}>
                       {DEMO_ACCOUNTS.map((account, index) => (
                         <Tooltip key={index} title={`Login as ${account.role}`}>
                           <Chip
@@ -482,9 +482,9 @@ export const Login: React.FC = () => {
                           />
                         </Tooltip>
                       ))}
-                    </Stack>
+                    </Stack> */}
                     
-                    {demoCredentials.show && (
+                    {/* {demoCredentials.show && (
                       <Fade in={demoCredentials.show}>
                         <Alert 
                           icon={<CheckCircle />} 
@@ -494,7 +494,7 @@ export const Login: React.FC = () => {
                           {demoCredentials.message}
                         </Alert>
                       </Fade>
-                    )}
+                    )} */}
                   </Box>
                 </form>
 

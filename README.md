@@ -1,4 +1,73 @@
-# React + TypeScript + Vite
+
+## Project Setup
+
+### Prerequisites
+- Node.js 18+ 
+- npm or yarn package manager
+
+### Installation
+
+1. Clone the repository:
+```bash
+git clone https://github.com/RuzaikRismy/mo-marketplace-web
+cd mo-marketplace-web
+```
+
+2. Install dependencies:
+```bash
+npm install
+```
+
+3. Start the development server:
+```bash
+npm run dev
+```
+
+The application will be available at `http://localhost:5173`
+
+### Build for Production
+
+```bash
+npm run build
+```
+
+### Code Quality
+
+Run linting:
+```bash
+npm run lint
+```
+
+Fix linting issues:
+```bash
+npm run lint:fix
+```
+
+### Project Structure
+
+```
+src/
+├── components/     # Reusable React components
+├── pages/         # Page components
+├── hooks/         # Custom React hooks
+├── utils/         # Utility functions
+├── types/         # TypeScript type definitions
+└── App.tsx        # Root component
+```
+
+### Environment Variables
+
+Create a `.env.local` file in the root directory:
+```
+VITE_API_BASE_URL=your_api_url
+```
+
+### Testing
+
+```bash
+npm run test
+```
+
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
